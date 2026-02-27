@@ -274,13 +274,13 @@ const categories = ["tout", "fullstack", "web", "mobile"];
 // Featured projects with images
 const featuredProjects = [
   { title: "DIOKO", desc: "App de paiement et interopérabilité entre services de transfert et cryptomonnaies.", stack: ["Django", "Flutter", "Angular"], type: "Full-Stack", cat: "Full-Stack", color: "#0891B2", images: ["/images/dioko.png", "/images/dioko2.png", "/images/dioko3.png"], mockup: "phone" },
-  { title: "Sénomètre", desc: "Relevés des compteurs d'eau pour SENEAU — inscription, dashboard et suivi conso.", stack: ["Django", "Flutter", "Figma"], type: "Mobile", cat: "Mobile", color: "#4479A1", images: ["/images/seter1.png", "/images/seterr2.png", "/images/seterr3.png"], mockup: "phone" },
-  { title: "App Logistique", desc: "Application de livraison type Yango & Deliveroo avec géolocalisation.", stack: ["Flutter", "Dart", "Firebase"], type: "Mobile", cat: "Mobile", color: "#DC2626", images: ["/images/livraison.png", "/images/Acceuil -loader.png"], mockup: "phone" },
+  { title: "Sénomètre", desc: "Relevés des compteurs d'eau pour SENEAU — inscription, dashboard et suivi conso.", stack: ["Django", "Flutter", "Figma"], type: "Mobile", cat: "Mobile", color: "#4479A1", images: ["/images/senometre.png", "/images/senometre2.png", "/images/seter1.png", "/images/seterr2.png", "/images/seterr3.png"], mockup: "phone" },
+  { title: "App Logistique", desc: "Application de livraison type Yango & Deliveroo avec géolocalisation.", stack: ["Flutter", "Dart", "Firebase"], type: "Mobile", cat: "Mobile", color: "#DC2626", images: ["/images/livraison.png", "/images/livraison2.png", "/images/Acceuil -loader.png"], mockup: "phone" },
   { title: "KaisoDoc", desc: "Application de gestion documentaire complète + version mobile.", stack: ["Django", "Flutter"], type: "Full-Stack", cat: "Full-Stack", color: "#FF4500", images: ["/images/kaisodoc.png", "/images/kaisodoc2.png"], mockup: "phone" },
   { title: "Recherche Immobilière", desc: "App de recherche de biens immobiliers avec filtres et géolocalisation.", stack: ["Flutter", "Node.js", "MongoDB"], type: "Mobile", cat: "Mobile", color: "#47A248", images: ["/images/immo1.png", "/images/immo2.png"], mockup: "phone" },
   { title: "ProBoutik", desc: "Application mobile de gestion des commandes clients pour les commerces.", stack: ["Flutter", "Django"], type: "Mobile", cat: "Mobile", color: "#845EF7", images: ["/images/proboutique.png", "/images/proboutique2.png", "/images/proboutique3.png"], mockup: "phone" },
   { title: "Whole Order", desc: "Application de commande et livraison pour la restauration.", stack: ["Flutter", "Dart", "Firebase"], type: "Mobile", cat: "Mobile", color: "#00C9A7", images: ["/images/wholeordeur.png", "/images/wholeorder2.png", "/images/wholeorder3.png"], mockup: "phone" },
-  { title: "Hizbut-Tarqiyyah", desc: "Application mobile pour la communauté — contenu, événements et notifications.", stack: ["Flutter", "Figma"], type: "Mobile", cat: "Mobile", color: "#1B5E20", images: ["/images/hizbu.png"], mockup: "phone" },
+  { title: "Hizbut-Tarqiyyah", desc: "Application mobile pour la communauté — contenu, événements et notifications.", stack: ["Flutter", "Figma"], type: "Mobile", cat: "Mobile", color: "#1B5E20", images: ["/images/hizbu.png", "/images/hizbu2.png", "/images/hizbu3.png"], mockup: "phone" },
 ];
 
 // UX projects with images
